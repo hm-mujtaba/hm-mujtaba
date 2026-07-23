@@ -43,4 +43,4 @@ I am interested in applying machine learning and embedded systems to solve real-
 ## Contact
 
 - Email: hmmujtaba34@gmail.com
-- LinkedIn: linkedin.com/in/h-m-mujtaba/)
+- LinkedIn: [h-m-mujtaba](https://www.linkedin.com/in/h-m-mujtaba/)
